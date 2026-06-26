@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symbiosis Portal</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar"></div>
+
+<!-- Header -->
+<header class="header">
+    <div class="logo-section">
+        <img src="../logo.png" alt="Left Logo">
+    </div>
+
+    <div class="right-logo">
+        <img src="../rightlogo.png" alt="Right Logo">
+    </div>
+</header>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <a href="#" onclick="showSection('timetable', this)">TIME TABLE</a>
+    <a href="#" onclick="showSection('results', this)">RESULTS</a>
+    <a href="#" onclick="showSection('convocation', this)">CONVOCATION</a>
+    <a href="#" onclick="openExamRules(this)">EXAMINATION RULES</a>
+</nav>
+
+<!-- RESULTS -->
+<section id="results" class="results-section">
+    <h2>RESULTS</h2>
+    <div class="results-divider"></div>
+
+    <div class="results-box">
+        <div class="form-group">
+            <label>Select Season <span>*</span></label>
+            <select>
+                <option>ODD 2025</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Enter Your PRN <span>*</span></label>
+            <input type="text" id="prnInput" placeholder="Enter PRN">
+            <button onclick="checkPRN()">Login</button>
+        </div>
+    </div>
+</section>
+
+<!-- TIME TABLE -->
+<section id="timetable" class="content-section" style="display:none;">
+    <h1 class="big-heading">TIME TABLE & EXAM FORMS CIRCULAR</h1>
+    <p class="session-text">ODD 2025</p>
+
+    <div class="faculty-list">
+        <div class="faculty-item">FACULTY OF LAW <span>+</span></div>
+        <div class="faculty-item">FACULTY OF MANAGEMENT <span>+</span></div>
+        <div class="faculty-item">FACULTY OF COMPUTER STUDIES <span>+</span></div>
+        <div class="faculty-item">FACULTY OF MEDICAL AND HEALTH SCIENCES <span>+</span></div>
+        <div class="faculty-item">FACULTY OF MEDIA AND COMMUNICATION <span>+</span></div>
+        <div class="faculty-item">FACULTY OF HUMANITIES AND SOCIAL SCIENCES <span>+</span></div>
+        <div class="faculty-item">FACULTY OF ENGINEERING <span>+</span></div>
+        <div class="faculty-item">FACULTY OF ARCHITECTURE AND DESIGN <span>+</span></div>
+    </div>
+</section>
+
+<!-- CONVOCATION -->
+<section id="convocation" class="content-section" style="display:none;">
+    <h2 class="instruction-heading">INSTRUCTIONS</h2>
+    <ol class="instruction-list">
+        <li>Please read instructions carefully.</li>
+        <li>Incomplete forms will not be processed.</li>
+        <li>Email: donotreply_exams@siu.edu.in</li>
+        <li>Fees must be cleared.</li>
+    </ol>
+</section>
+
+<!-- SCRIPT -->
+<script>
+let attemptCount = 0;
+
+/* NAVBAR ACTIVE LOGIC */
+function setActive(el) {
+    const links = document.querySelectorAll(".navbar a");
+    links.forEach(link => link.classList.remove("active"));
+    el.classList.add("active");
+}
+
+function showSection(id, el) {
+    document.getElementById("results").style.display = "none";
+    document.getElementById("timetable").style.display = "none";
+    document.getElementById("convocation").style.display = "none";
+
+    document.getElementById(id).style.display = "block";
+    setActive(el);
+}
+
+/* EXAM RULES PDF */
+function openExamRules(el) {
+    setActive(el);
+    window.open("exam_rules.pdf", "_blank");
+}
+
+/* PRN LOGIN WITH RETRY + CLEAR INPUT */
+function showCrashScreen() {
+    document.body.innerHTML = `
+        <div style="
+            height:100vh;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            flex-direction:column;
+            font-family:Arial, Helvetica, sans-serif;
+            background:#ffffff;
+            color:#444;
+            text-align:center;
+        ">
+            <h2 style="margin-bottom:10px;">
+                503 Service Temporarily Unavailable
+            </h2>
+            <p>The server is overloaded or under maintenance.</p>
+            <p>Please refresh the page and try again later.</p>
+        </div>
+    `;
+}
+
+function checkPRN() {
+    const prnInput = document.getElementById("prnInput");
+    const prn = prnInput.value.trim();
+
+    if (prn === "") return;
+
+    // get attempt count from sessionStorage
+    let attemptCount = Number(sessionStorage.getItem("attemptCount")) || 0;
+
+    // ❌ WRONG PRN → CRASH (do NOT increase count)
+    if (prn !== "23070123033") {
+        showCrashScreen();
+        return;
+    }
+
+    // ✅ CORRECT PRN → increment count
+    attemptCount++;
+    sessionStorage.setItem("attemptCount", attemptCount);
+
+    // ⏳ First 4 correct attempts → CRASH
+    if (attemptCount < 5) {
+        showCrashScreen();
+        return;
+    }
+
+    // ✅ 5th correct attempt → SUCCESS
+    sessionStorage.removeItem("attemptCount"); // reset for next visit
+    window.location.href = "../student.html";
+}
+</script>
+
+</body>
+</html>

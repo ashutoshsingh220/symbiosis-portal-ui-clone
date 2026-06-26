@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar"></div>
+
+<!-- Header -->
+<header class="header">
+    <div class="logo-section">
+        <img src="logo.png" alt="Left Logo">
+    </div>
+
+    <div class="right-logo">
+        <img src="rightlogo.png" alt="Right Logo">
+    </div>
+</header>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <a href="#">DASHBOARD</a>
+    <a href="#">RESULTS</a>
+    <a href="#" onclick="logout()">LOGOUT</a>
+</nav>
+
+<!-- RESULTS SECTION -->
+<section class="results-section">
+    <h2>RESULTS</h2>
+    <div class="results-divider"></div>
+
+    <div class="results-box">
+
+        <!-- Semester -->
+        <div class="form-group">
+            <label>Semester <span>*</span></label>
+            <select id="semester" onchange="handleSemesterChange()">
+                <option value="">Select Semester</option>
+                <option>Semester 1</option>
+                <option>Semester 2</option>
+                <option>Semester 3</option>
+                <option>Semester 4</option>
+                <option>Semester 5</option>
+            </select>
+        </div>
+
+        <!-- Seat No (ONLY FOR SEM 5) -->
+        <div class="form-group" id="seatBlock" style="display:none;">
+            <label>Enter Seat No <span>*</span></label>
+            <input type="text" id="seatNo" placeholder="Enter Seat Number">
+        </div>
+
+        <!-- Button -->
+        <div class="form-group center-btn">
+            <button onclick="openResult()">SEE RESULT</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- SCRIPT -->
+<script>
+let seatAttemptCount = 0;
+
+function logout() {
+    window.location.href = "index.html";
+}
+
+function handleSemesterChange() {
+    const semester = document.getElementById("semester").value;
+    const seatBlock = document.getElementById("seatBlock");
+    const seatInput = document.getElementById("seatNo");
+
+    if (semester === "Semester 5") {
+        seatBlock.style.display = "flex";
+        seatAttemptCount = 0;      // reset attempts on semester change
+        seatInput.value = "";      // clear previous input
+    } else {
+        seatBlock.style.display = "none";
+    }
+}
+
+function openResult() {
+    const semester = document.getElementById("semester").value;
+
+    if (semester === "") {
+        alert("Please select a semester");
+        return;
+    }
+
+    /* Semester 1–4 → direct open */
+    if (semester !== "Semester 5") {
+        const semNo = semester.split(" ")[1];
+        window.open(`results/sem${semNo}.pdf`, "_blank");
+        return;
+    }
+
+    /* Semester 5 → seat no logic */
+    const seatInput = document.getElementById("seatNo");
+    const seatNo = seatInput.value.trim();
+
+    if (seatNo === "") {
+        alert("Please enter Seat No");
+        return;
+    }
+
+    if (seatNo !== "505528") {
+        alert("Invalid Seat No");
+        seatInput.value = "";
+        return;
+    }
+
+    seatAttemptCount++;
+
+    /* Simulate server busy for first 2 attempts */
+    if (seatAttemptCount < 3) {
+        setTimeout(() => {
+            alert("Server busy. Please try again.");
+            seatInput.value = "";   // force re-entry
+        }, 2000);
+        return;
+    }
+
+    /* Success on 3rd attempt */
+    setTimeout(() => {
+        window.open("results/sem5.pdf", "_blank");
+    }, 1500);
+}
+</script>
+
+</body>
+</html>
