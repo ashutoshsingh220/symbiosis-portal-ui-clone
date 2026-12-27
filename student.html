@@ -46,10 +46,12 @@
                 <option>Semester 3</option>
                 <option>Semester 4</option>
                 <option>Semester 5</option>
+                <option>Semester 6</option>
+                <option>Semester 7</option>
             </select>
         </div>
 
-        <!-- Seat No (ONLY FOR SEM 5) -->
+        <!-- Seat No (ONLY FOR SEM 7) -->
         <div class="form-group" id="seatBlock" style="display:none;">
             <label>Enter Seat No <span>*</span></label>
             <input type="text" id="seatNo" placeholder="Enter Seat Number">
@@ -76,7 +78,7 @@ function handleSemesterChange() {
     const seatBlock = document.getElementById("seatBlock");
     const seatInput = document.getElementById("seatNo");
 
-    if (semester === "Semester 5") {
+    if (semester === "Semester 7") {
         seatBlock.style.display = "flex";
         seatAttemptCount = 0;      // reset attempts on semester change
         seatInput.value = "";      // clear previous input
@@ -93,14 +95,14 @@ function openResult() {
         return;
     }
 
-    /* Semester 1–4 → direct open */
-    if (semester !== "Semester 5") {
+    /* Semester 1–6 → direct open */
+    if (semester !== "Semester 7") {
         const semNo = semester.split(" ")[1];
         window.open(`results/sem${semNo}.pdf`, "_blank");
         return;
     }
 
-    /* Semester 5 → seat no logic */
+    /* Semester 7 → seat no logic */
     const seatInput = document.getElementById("seatNo");
     const seatNo = seatInput.value.trim();
 
@@ -109,7 +111,7 @@ function openResult() {
         return;
     }
 
-    if (seatNo !== "505528") {
+    if (seatNo !== "509527") {
         alert("Invalid Seat No");
         seatInput.value = "";
         return;
@@ -128,7 +130,7 @@ function openResult() {
 
     /* Success on 3rd attempt */
     setTimeout(() => {
-        window.open("results/sem5.pdf", "_blank");
+        window.open("results/sem7.pdf", "_blank");
     }, 1500);
 }
 </script>

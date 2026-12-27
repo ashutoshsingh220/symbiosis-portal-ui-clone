@@ -74,8 +74,8 @@ It is a good showcase project for:
 ### Student Result Flow
 - After the allowed PRN flow succeeds, the user reaches `student.html`
 - The student selects a semester
-- For semesters 1 to 4, the corresponding PDF opens directly
-- Semester 5 includes an additional seat number verification flow
+- For semesters 1 to 6, the corresponding PDF opens directly
+- Semester 7 includes an additional seat number verification flow
 
 ## Run Locally
 
