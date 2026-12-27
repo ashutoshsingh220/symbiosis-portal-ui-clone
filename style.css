@@ -114,6 +114,10 @@
     font-weight: 700;
 }
 
+.form-group label span {
+    color: red;
+}
+
 /* Inputs */
 .form-group select,
 .form-group input {
