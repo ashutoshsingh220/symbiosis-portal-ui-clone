@@ -58,94 +58,180 @@
         <p class="session-text">ODD 2026</p>
 
         <div class="faculty-list">
-            <div class="faculty-item">
-                <span class="faculty-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M13.5 3.5l7 7-2.1 2.1-1.4-1.4-4.2 4.2 1.4 1.4-2.1 2.1-7-7 2.1-2.1 1.4 1.4 4.2-4.2-1.4-1.4 2.1-2.1zM3 19h12v2H3v-2z"/>
-                    </svg>
-                </span>
-                <span class="faculty-name">FACULTY OF LAW</span>
-                <span class="faculty-plus">+</span>
+            <div class="faculty-group">
+                <div class="faculty-item" onclick="toggleFaculty(this)" role="button" tabindex="0" aria-expanded="false">
+                    <span class="faculty-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M13.5 3.5l7 7-2.1 2.1-1.4-1.4-4.2 4.2 1.4 1.4-2.1 2.1-7-7 2.1-2.1 1.4 1.4 4.2-4.2-1.4-1.4 2.1-2.1zM3 19h12v2H3v-2z"/>
+                        </svg>
+                    </span>
+                    <span class="faculty-name">FACULTY OF LAW</span>
+                    <span class="faculty-plus">+</span>
+                </div>
+                <div class="faculty-schools">
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS LAW SCHOOL, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS LAW SCHOOL, NOIDA</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS LAW SCHOOL, HYDERABAD</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS LAW SCHOOL, NAGPUR</div>
+                </div>
             </div>
 
-            <div class="faculty-item">
-                <span class="faculty-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
-                    </svg>
-                </span>
-                <span class="faculty-name">FACULTY OF MANAGEMENT</span>
-                <span class="faculty-plus">+</span>
+            <div class="faculty-group">
+                <div class="faculty-item" onclick="toggleFaculty(this)" role="button" tabindex="0" aria-expanded="false">
+                    <span class="faculty-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+                        </svg>
+                    </span>
+                    <span class="faculty-name">FACULTY OF MANAGEMENT</span>
+                    <span class="faculty-plus">+</span>
+                </div>
+                <div class="faculty-schools">
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF BUSINESS MANAGEMENT, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF INTERNATIONAL BUSINESS, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS CENTRE FOR MANAGEMENT &amp; HUMAN RESOURCE DEVELOPMENT, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF MANAGEMENT STUDIES, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF DIGITAL AND TELECOM MANAGEMENT, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS CENTRE FOR MANAGEMENT STUDIES, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF OPERATIONS MANAGEMENT, NASHIK</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF BUSINESS MANAGEMENT, BENGALURU</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS SCHOOL OF BANKING &amp; FINANCE, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS CENTRE FOR MANAGEMENT STUDIES, NOIDA</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF BUSINESS MANAGEMENT, HYDERABAD</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF BUSINESS MANAGEMENT, NAGPUR</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS CENTRE FOR MANAGEMENT STUDIES, NAGPUR</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS CENTRE FOR SKILL DEVELOPMENT, NAGPUR</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS CENTRE FOR MANAGEMENT STUDIES, BENGALURU</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS CENTRE FOR MANAGEMENT STUDIES, HYDERABAD</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF BUSINESS MANAGEMENT, NOIDA</div>
+                </div>
             </div>
 
-            <div class="faculty-item">
-                <span class="faculty-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M20 18c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/>
-                    </svg>
-                </span>
-                <span class="faculty-name">FACULTY OF COMPUTER STUDIES</span>
-                <span class="faculty-plus">+</span>
+            <div class="faculty-group">
+                <div class="faculty-item" onclick="toggleFaculty(this)" role="button" tabindex="0" aria-expanded="false">
+                    <span class="faculty-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20 18c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/>
+                        </svg>
+                    </span>
+                    <span class="faculty-name">FACULTY OF COMPUTER STUDIES</span>
+                    <span class="faculty-plus">+</span>
+                </div>
+                <div class="faculty-schools">
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF COMPUTER STUDIES &amp; RESEARCH, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS CENTRE FOR INFORMATION TECHNOLOGY, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS ARTIFICIAL INTELLIGENCE INSTITUTE, PUNE</div>
+                </div>
             </div>
 
-            <div class="faculty-item">
-                <span class="faculty-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M19 6h-2V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v2H5c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zM9 4h6v2H9V4zm7 10h-3v3h-2v-3H8v-2h3V9h2v3h3v2z"/>
-                    </svg>
-                </span>
-                <span class="faculty-name">FACULTY OF MEDICAL AND HEALTH SCIENCES</span>
-                <span class="faculty-plus">+</span>
+            <div class="faculty-group">
+                <div class="faculty-item" onclick="toggleFaculty(this)" role="button" tabindex="0" aria-expanded="false">
+                    <span class="faculty-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 6h-2V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v2H5c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zM9 4h6v2H9V4zm7 10h-3v3h-2v-3H8v-2h3V9h2v3h3v2z"/>
+                        </svg>
+                    </span>
+                    <span class="faculty-name">FACULTY OF MEDICAL AND HEALTH SCIENCES</span>
+                    <span class="faculty-plus">+</span>
+                </div>
+                <div class="faculty-schools">
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF HEALTH SCIENCES, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS COLLEGE OF NURSING, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS SCHOOL OF BIOLOGICAL SCIENCES, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS SCHOOL OF SPORTS SCIENCES, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS SCHOOL OF CULINARY ARTS AND NUTRITIONAL SCIENCES, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS SCHOOL FOR ONLINE AND DIGITAL LEARNING, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS CENTRE FOR HEALTH SKILLS, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS MEDICAL COLLEGE FOR WOMEN (SMCW), PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS UNIVERSITY HOSPITAL AND RESEARCH CENTRE, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS COLLEGE OF PHYSIOTHERAPY (SCOP), PUNE</div>
+                </div>
             </div>
 
-            <div class="faculty-item">
-                <span class="faculty-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M18 11v2h4v-2h-4zm-2 6.61c.96.71 2.21 1.65 3.2 2.39.4-.53.8-1.07 1.2-1.6-.99-.74-2.24-1.68-3.2-2.4-.4.54-.8 1.08-1.2 1.61zM20.4 5.6c-.4-.53-.8-1.07-1.2-1.6-.99.74-2.24 1.68-3.2 2.4.4.53.8 1.07 1.2 1.6.96-.72 2.21-1.65 3.2-2.4zM4 9c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h1v4h2v-4h1l5 3V6L8 9H4zm11.5 3c0-1.33-.58-2.53-1.5-3.35v6.69c.92-.81 1.5-2.01 1.5-3.34z"/>
-                    </svg>
-                </span>
-                <span class="faculty-name">FACULTY OF MEDIA AND COMMUNICATION</span>
-                <span class="faculty-plus">+</span>
+            <div class="faculty-group">
+                <div class="faculty-item" onclick="toggleFaculty(this)" role="button" tabindex="0" aria-expanded="false">
+                    <span class="faculty-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18 11v2h4v-2h-4zm-2 6.61c.96.71 2.21 1.65 3.2 2.39.4-.53.8-1.07 1.2-1.6-.99-.74-2.24-1.68-3.2-2.4-.4.54-.8 1.08-1.2 1.61zM20.4 5.6c-.4-.53-.8-1.07-1.2-1.6-.99.74-2.24 1.68-3.2 2.4.4.53.8 1.07 1.2 1.6.96-.72 2.21-1.65 3.2-2.4zM4 9c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h1v4h2v-4h1l5 3V6L8 9H4zm11.5 3c0-1.33-.58-2.53-1.5-3.35v6.69c.92-.81 1.5-2.01 1.5-3.34z"/>
+                        </svg>
+                    </span>
+                    <span class="faculty-name">FACULTY OF MEDIA AND COMMUNICATION</span>
+                    <span class="faculty-plus">+</span>
+                </div>
+                <div class="faculty-schools">
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF MEDIA &amp; COMMUNICATION, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS SCHOOL OF MEDIA &amp; COMMUNICATION, BENGALURU</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS CENTRE FOR MEDIA AND COMMUNICATION, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS SCHOOL OF VISUAL ARTS AND PHOTOGRAPHY, PUNE</div>
+                </div>
             </div>
 
-            <div class="faculty-item">
-                <span class="faculty-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M9 11c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h10.5c-.32-.61-.5-1.29-.5-2 0-1.15.46-2.19 1.2-2.96-.99-.64-2.13-1.04-3.2-1.04zm10.5-6.5l-1.1 1.1c.68.68 1.1 1.62 1.1 2.65s-.42 1.97-1.1 2.65l1.1 1.1c.97-.97 1.5-2.28 1.5-3.75s-.53-2.78-1.5-3.75zm-2.8 2.8l-1.1 1.1c.24.24.4.58.4.95s-.16.71-.4.95l1.1 1.1c.51-.51.8-1.22.8-2.05s-.29-1.54-.8-2.05z"/>
-                    </svg>
-                </span>
-                <span class="faculty-name">FACULTY OF HUMANITIES AND SOCIAL SCIENCES</span>
-                <span class="faculty-plus">+</span>
+            <div class="faculty-group">
+                <div class="faculty-item" onclick="toggleFaculty(this)" role="button" tabindex="0" aria-expanded="false">
+                    <span class="faculty-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M9 11c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h10.5c-.32-.61-.5-1.29-.5-2 0-1.15.46-2.19 1.2-2.96-.99-.64-2.13-1.04-3.2-1.04zm10.5-6.5l-1.1 1.1c.68.68 1.1 1.62 1.1 2.65s-.42 1.97-1.1 2.65l1.1 1.1c.97-.97 1.5-2.28 1.5-3.75s-.53-2.78-1.5-3.75zm-2.8 2.8l-1.1 1.1c.24.24.4.58.4.95s-.16.71-.4.95l1.1 1.1c.51-.51.8-1.22.8-2.05s-.29-1.54-.8-2.05z"/>
+                        </svg>
+                    </span>
+                    <span class="faculty-name">FACULTY OF HUMANITIES AND SOCIAL SCIENCES</span>
+                    <span class="faculty-plus">+</span>
+                </div>
+                <div class="faculty-schools">
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS SCHOOL OF ECONOMICS, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS SCHOOL FOR LIBERAL ARTS, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS SCHOOL OF INTERNATIONAL STUDIES, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS STATISTICAL INSTITUTE, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>ROTARY PEACE CENTRE, PUNE</div>
+                </div>
             </div>
 
-            <div class="faculty-item">
-                <span class="faculty-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.5.5 0 00.12-.64l-1.92-3.32a.5.5 0 00-.61-.22l-2.39.96a7.04 7.04 0 00-1.62-.94l-.36-2.54A.5.5 0 0013.9 2h-3.84a.5.5 0 00-.49.41l-.36 2.54a7.04 7.04 0 00-1.62.94l-2.39-.96a.5.5 0 00-.61.22L2.67 8.47a.5.5 0 00.12.64l2.03 1.58c-.05.3-.07.62-.07.94s.02.64.07.94l-2.03 1.58a.5.5 0 00-.12.64l1.92 3.32c.13.22.39.31.61.22l2.39-.96c.5.38 1.04.7 1.62.94l.36 2.54c.05.24.25.41.49.41h3.84c.24 0 .44-.17.49-.41l.36-2.54c.58-.24 1.12-.56 1.62-.94l2.39.96c.22.09.48 0 .61-.22l1.92-3.32a.5.5 0 00-.12-.64l-2.01-1.58zM12 15.5A3.5 3.5 0 1112 8.5a3.5 3.5 0 010 7z"/>
-                    </svg>
-                </span>
-                <span class="faculty-name">FACULTY OF ENGINEERING</span>
-                <span class="faculty-plus">+</span>
+            <div class="faculty-group">
+                <div class="faculty-item" onclick="toggleFaculty(this)" role="button" tabindex="0" aria-expanded="false">
+                    <span class="faculty-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.5.5 0 00.12-.64l-1.92-3.32a.5.5 0 00-.61-.22l-2.39.96a7.04 7.04 0 00-1.62-.94l-.36-2.54A.5.5 0 0013.9 2h-3.84a.5.5 0 00-.49.41l-.36 2.54a7.04 7.04 0 00-1.62.94l-2.39-.96a.5.5 0 00-.61.22L2.67 8.47a.5.5 0 00.12.64l2.03 1.58c-.05.3-.07.62-.07.94s.02.64.07.94l-2.03 1.58a.5.5 0 00-.12.64l1.92 3.32c.13.22.39.31.61.22l2.39-.96c.5.38 1.04.7 1.62.94l.36 2.54c.05.24.25.41.49.41h3.84c.24 0 .44-.17.49-.41l.36-2.54c.58-.24 1.12-.56 1.62-.94l2.39.96c.22.09.48 0 .61-.22l1.92-3.32a.5.5 0 00-.12-.64l-2.01-1.58zM12 15.5A3.5 3.5 0 1112 8.5a3.5 3.5 0 010 7z"/>
+                        </svg>
+                    </span>
+                    <span class="faculty-name">FACULTY OF ENGINEERING</span>
+                    <span class="faculty-plus">+</span>
+                </div>
+                <div class="faculty-schools">
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF TECHNOLOGY, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF GEOINFORMATICS, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF TECHNOLOGY, NAGPUR</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF TECHNOLOGY, HYDERABAD</div>
+                </div>
             </div>
 
-            <div class="faculty-item">
-                <span class="faculty-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2a2 2 0 00-1 3.73V7H7v2h3.14L5 21h2.2l1.7-4h6.2l1.7 4H19L13.86 9H17V7h-4V5.73A2 2 0 0012 2zm0 8.5L14.25 15h-4.5L12 10.5z"/>
-                    </svg>
-                </span>
-                <span class="faculty-name">FACULTY OF ARCHITECTURE AND DESIGN</span>
-                <span class="faculty-plus">+</span>
+            <div class="faculty-group">
+                <div class="faculty-item" onclick="toggleFaculty(this)" role="button" tabindex="0" aria-expanded="false">
+                    <span class="faculty-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2a2 2 0 00-1 3.73V7H7v2h3.14L5 21h2.2l1.7-4h6.2l1.7 4H19L13.86 9H17V7h-4V5.73A2 2 0 0012 2zm0 8.5L14.25 15h-4.5L12 10.5z"/>
+                        </svg>
+                    </span>
+                    <span class="faculty-name">FACULTY OF ARCHITECTURE AND DESIGN</span>
+                    <span class="faculty-plus">+</span>
+                </div>
+                <div class="faculty-schools">
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF DESIGN, PUNE</div>
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE DESIGN, NAGPUR</div>
+                </div>
             </div>
 
-            <div class="faculty-item">
-                <span class="faculty-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6L23 9l-11-6zm5 12.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
-                    </svg>
-                </span>
-                <span class="faculty-name">FACULTY OF EDUCATION</span>
-                <span class="faculty-plus">+</span>
+            <div class="faculty-group">
+                <div class="faculty-item" onclick="toggleFaculty(this)" role="button" tabindex="0" aria-expanded="false">
+                    <span class="faculty-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6L23 9l-11-6zm5 12.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+                        </svg>
+                    </span>
+                    <span class="faculty-name">FACULTY OF EDUCATION</span>
+                    <span class="faculty-plus">+</span>
+                </div>
+                <div class="faculty-schools">
+                    <div class="school-item"><span class="school-plus">+</span>SYMBIOSIS INSTITUTE OF EDUCATION, PUNE</div>
+                </div>
             </div>
         </div>
     </div>
@@ -203,6 +289,26 @@ function showSection(id, el) {
     document.getElementById(id).style.display = "block";
     setActive(el);
 }
+
+/* FACULTY ACCORDION TOGGLE */
+function toggleFaculty(el) {
+    const group = el.parentElement;
+    const isOpen = group.classList.toggle("open");
+    const sign = el.querySelector(".faculty-plus");
+    if (sign) {
+        sign.textContent = isOpen ? "-" : "+";
+    }
+    el.setAttribute("aria-expanded", String(isOpen));
+}
+
+document.querySelectorAll(".faculty-item").forEach(item => {
+    item.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            toggleFaculty(item);
+        }
+    });
+});
 
 /* EXAM RULES PDF */
 function openExamRules(el) {

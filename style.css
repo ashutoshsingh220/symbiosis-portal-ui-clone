@@ -202,13 +202,54 @@
     border: 1px solid #e6e6e6;
     border-radius: 2px;
     min-height: 54px;
-    padding: 8px 0 8px 18px;
+    padding: 0 0 0 18px;
     cursor: pointer;
     transition: background-color 0.15s ease;
 }
 
 .faculty-item:hover {
-    background-color: #ebebeb;
+    background-color: #e2e2e2;
+}
+
+.faculty-item:hover .faculty-plus {
+    background-color: #b0b0b0;
+}
+
+.faculty-group.open .faculty-item {
+    background-color: #e2e2e2;
+}
+
+.faculty-group.open .faculty-plus {
+    background-color: #a9a9a9;
+    color: #222222;
+}
+
+.faculty-schools {
+    display: none;
+    padding: 8px 0 6px;
+}
+
+.faculty-group.open .faculty-schools {
+    display: block;
+}
+
+.school-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #222222;
+    letter-spacing: 0.2px;
+}
+
+.school-plus {
+    font-weight: 700;
+    margin-right: 10px;
+    color: #111111;
+    width: 12px;
+    text-align: center;
+    flex-shrink: 0;
 }
 
 .faculty-icon {
