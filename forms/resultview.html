@@ -274,20 +274,13 @@
 <script>
 let attemptCount = 0;
 
-/* NAVBAR ACTIVE LOGIC */
-function setActive(el) {
-    const links = document.querySelectorAll(".navbar a");
-    links.forEach(link => link.classList.remove("active"));
-    el.classList.add("active");
-}
-
-function showSection(id, el) {
+/* SECTION SWITCH LOGIC */
+function showSection(id) {
     document.getElementById("results").style.display = "none";
     document.getElementById("timetable").style.display = "none";
     document.getElementById("convocation").style.display = "none";
 
     document.getElementById(id).style.display = "block";
-    setActive(el);
 }
 
 /* FACULTY ACCORDION TOGGLE */
@@ -311,8 +304,7 @@ document.querySelectorAll(".faculty-item").forEach(item => {
 });
 
 /* EXAM RULES PDF */
-function openExamRules(el) {
-    setActive(el);
+function openExamRules() {
     window.open("../exam_rules.pdf", "_blank");
 }
 
